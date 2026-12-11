@@ -134,5 +134,5 @@ class Generator:
             result=self.fresh('result'); init={'list':'mutableListOf<Any?>()','set':'linkedSetOf<Any?>()','dict':'linkedMapOf<Any?,Any?>()'}[n.collection]
             act=f'{result}[{self.expr(n.key,env)}] = {self.expr(n.value,env)}' if n.collection=='dict' else f'{result}.add({self.expr(n.value,env)})'
             cond=f'if (truth({self.expr(n.cond,env)})) ' if n.cond else ''
-            return f'run {{ val {env} = Frame({f}, {local}); val {result} = {init}; for ({tmp} in iterable({e(n.iterable)})) {{ {assignments}; {cond}{{ {act} }}'+('()' if not n.cond else '')+f' }}; {result} }}'
+            return f'run {{ val {env} = Frame({f}, {local}); val {result} = {init}; for ({tmp} in iterable({e(n.iterable)})) {{ {assignments}; {(cond+'{ '+act+' }') if n.cond else act} }}; {result} }}'
         fail(n,'expressão sem tradução: '+k)

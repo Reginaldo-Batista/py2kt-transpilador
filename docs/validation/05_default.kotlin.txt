@@ -1,0 +1,25 @@
+=== SISTEMA ACADÊMICO ===
+Disciplina: Programação
+Período: 2026.2
+
+Aluno: Ana
+Matrícula: 101
+Notas: [8.5, 9.0, 7.5]
+Média: 8.33
+Situação: Aprovado
+
+Aluno: Bruno
+Matrícula: 102
+Notas: [5.0, 6.0, 4.5]
+Média: 5.17
+Situação: Reprovado
+
+Aluno: Carlos
+Matrícula: 103
+Notas: [7.0, 8.0, 9.0]
+Média: 8.00
+Situação: Aprovado
+
+Matrículas cadastradas: {101, 102, 103}
+Consulta da matrícula 102:
+Bruno

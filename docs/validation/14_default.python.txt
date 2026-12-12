@@ -1,0 +1,7 @@
+=== SISTEMA DE PEDIDOS ===
+Novo pedido recebido!
+E-mail enviado para Ana.
+Estoque atualizado: 1 unidade(s) vendida(s).
+Venda registrada no valor de R$ 3500.00
+
+Processamento concluído.

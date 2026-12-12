@@ -1,0 +1,22 @@
+=== SISTEMA DE TRANSFERÊNCIAS ===
+
+Transferindo R$ 300.00
+Transferência realizada com sucesso!
+Operação encerrada.
+
+Transferindo R$ 1000.00
+Erro financeiro: Saldo insuficiente para transferência.
+Operação encerrada.
+
+Transferindo R$ 100.00
+Erro cadastral: Conta de origem inexistente.
+Operação encerrada.
+
+Transferindo R$ -50.00
+Erro de validação: O valor deve ser maior que zero.
+Operação encerrada.
+
+=== SALDOS FINAIS ===
+Conta 101 - Ana: R$ 1200.00
+Conta 102 - Bruno: R$ 1100.00
+Conta 103 - Carlos: R$ 200.00

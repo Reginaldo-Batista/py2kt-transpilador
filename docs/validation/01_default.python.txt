@@ -1,0 +1,13 @@
+=== RELATÓRIO DE VENDAS ===
+Teclado: R$ 135.00
+Mouse: R$ 72.00
+Monitor: R$ 810.00
+Mousepad: R$ 36.00
+Headset: R$ 225.00
+
+Produtos acima de R$ 100:
+Teclado
+Monitor
+Headset
+
+Faturamento total: R$ 1278.00

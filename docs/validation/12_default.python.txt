@@ -1,0 +1,15 @@
+=== CONSULTA DE ESTOQUES ===
+Iniciando consulta: Fornecedor A
+Iniciando consulta: Fornecedor B
+Iniciando consulta: Fornecedor C
+Consulta finalizada: Fornecedor C
+Consulta finalizada: Fornecedor B
+Consulta finalizada: Fornecedor A
+
+=== RESULTADOS ===
+Fornecedor A: 50 unidades
+Fornecedor B: 30 unidades
+Fornecedor C: 80 unidades
+
+Estoque total: 160
+Tempo de execução: 3.09 segundos

@@ -1,0 +1,70 @@
+=== LANCHONETE PYTHON ===
+
+1 - Ver cardápio
+2 - Adicionar produto
+3 - Consultar carrinho
+4 - Finalizar pedido
+Escolha uma opção: Carrinho vazio.
+
+1 - Ver cardápio
+2 - Adicionar produto
+3 - Consultar carrinho
+4 - Finalizar pedido
+Escolha uma opção: Adicione produtos antes de finalizar.
+
+1 - Ver cardápio
+2 - Adicionar produto
+3 - Consultar carrinho
+4 - Finalizar pedido
+Escolha uma opção: Opção inválida.
+
+1 - Ver cardápio
+2 - Adicionar produto
+3 - Consultar carrinho
+4 - Finalizar pedido
+Escolha uma opção: 
+=== CARDÁPIO ===
+1 - Hambúrguer: R$ 18.00
+2 - Pizza: R$ 35.00
+3 - Refrigerante: R$ 7.00
+4 - Batata frita: R$ 12.00
+
+1 - Ver cardápio
+2 - Adicionar produto
+3 - Consultar carrinho
+4 - Finalizar pedido
+Escolha uma opção: Código do produto: Digite um código numérico.
+
+1 - Ver cardápio
+2 - Adicionar produto
+3 - Consultar carrinho
+4 - Finalizar pedido
+Escolha uma opção: Código do produto: Produto não encontrado.
+
+1 - Ver cardápio
+2 - Adicionar produto
+3 - Consultar carrinho
+4 - Finalizar pedido
+Escolha uma opção: Código do produto: Produto adicionado!
+
+1 - Ver cardápio
+2 - Adicionar produto
+3 - Consultar carrinho
+4 - Finalizar pedido
+Escolha uma opção: Código do produto: Produto adicionado!
+
+1 - Ver cardápio
+2 - Adicionar produto
+3 - Consultar carrinho
+4 - Finalizar pedido
+Escolha uma opção: Hambúrguer: R$ 18.00
+Pizza: R$ 35.00
+Total: R$ 53.00
+
+1 - Ver cardápio
+2 - Adicionar produto
+3 - Consultar carrinho
+4 - Finalizar pedido
+Escolha uma opção: 
+Total final: R$ 50.35
+Pedido finalizado!

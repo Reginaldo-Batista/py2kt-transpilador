@@ -1,0 +1,10 @@
+=== RESUMO DA COMPRA ===
+Subtotal: R$ 360.00
+Desconto: R$ 54.00
+Total: R$ 306.00
+
+=== EXPRESSÕES ===
+Sem parênteses: 20
+Com parênteses: 30
+Cupom aplicável: False
+Permissão de consulta: True

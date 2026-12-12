@@ -1,0 +1,12 @@
+=== VENDA DE INGRESSOS ===
+Carlos comprou 2 ingresso(s).
+Restantes: 8
+Ana comprou 3 ingresso(s).
+Restantes: 5
+Daniela comprou 5 ingresso(s).
+Restantes: 0
+Bruno: ingressos insuficientes.
+Eduardo: ingressos insuficientes.
+
+=== RESULTADO FINAL ===
+Ingressos restantes: 0

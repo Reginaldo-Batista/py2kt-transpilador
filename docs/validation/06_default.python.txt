@@ -1,0 +1,13 @@
+=== CONTROLE DE ACESSOS ===
+Usuário Ana acessou o sistema.
+Usuário Bruno acessou o sistema.
+
+Acessos da sessão de Ana:
+1
+2
+3
+
+Acessos da sessão de Bruno:
+1
+
+Total global de acessos: 2

@@ -1,0 +1,17 @@
+=== SISTEMA DE FOLHA DE PAGAMENTO ===
+
+=== DADOS DO FUNCIONÁRIO ===
+nome: Ana
+cargo: Analista
+salario: 3200
+setor: Tecnologia
+
+=== RESULTADOS ===
+Salário bruto de Ana: R$ 3200.00
+Salário de Bruno: R$ 3150.00
+Desconto de Ana: R$ 256.00
+Salário líquido de Ana: R$ 2944.00
+
+Benefícios: ['Vale-transporte', 'Vale-alimentação']
+Valor retornado pela função: 10000
+Salário original: 3200

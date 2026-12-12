@@ -1,0 +1,19 @@
+=== CADASTRO DE PRODUTO ===
+Produto: Notebook
+Identificador: PROD-1025
+Quantidade: 5
+Preço: R$ 3499.90
+Valor do estoque: R$ 17499.50
+Disponível para venda: True
+
+=== TIPOS DE DADOS ===
+Nome: <class 'str'>
+Quantidade: <class 'int'>
+Preço: <class 'decimal.Decimal'>
+Disponibilidade: <class 'bool'>
+Código: <class 'int'>
+
+=== NÚMERO COMPLEXO ===
+Impedância: (3+4j)
+Parte real: 3.0
+Parte imaginária: 4.0

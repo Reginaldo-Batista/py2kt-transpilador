@@ -1,0 +1,78 @@
+build/core.kt:8:9: warning: unreachable code
+        null
+        ^
+build/edge.kt:12:9: warning: unreachable code
+        null
+        ^
+examples/kotlin/01_programacao_funcional.kt:10:9: warning: unreachable code
+        null
+        ^
+examples/kotlin/01_programacao_funcional.kt:14:9: warning: unreachable code
+        null
+        ^
+examples/kotlin/02_programacao_logica.kt:15:9: warning: unreachable code
+        null
+        ^
+examples/kotlin/02_programacao_logica.kt:20:9: warning: unreachable code
+        null
+        ^
+examples/kotlin/03_orientacao_objetos.kt:16:9: warning: unreachable code
+        null
+        ^
+examples/kotlin/03_orientacao_objetos.kt:26:179: warning: parameter 'env10' is never used, could be renamed to _
+    cls1.set("sacar", PyFn("sacar", listOf<Param>(Param("self", "", Missing), Param("valor", "", Missing)), env, setOf<String>(), setOf<String>(), setOf<String>(), false) fn9@ { env10 ->
+                                                                                                                                                                                  ^
+examples/kotlin/03_orientacao_objetos.kt:50:9: warning: unreachable code
+        null
+        ^
+examples/kotlin/03_orientacao_objetos.kt:63:9: warning: unreachable code
+        null
+        ^
+examples/kotlin/05_tipos_compostos.kt:20:9: warning: unreachable code
+        null
+        ^
+examples/kotlin/06_escopo_variaveis.kt:20:13: warning: unreachable code
+            null
+            ^
+examples/kotlin/06_escopo_variaveis.kt:23:9: warning: unreachable code
+        null
+        ^
+examples/kotlin/07_expressoes_operadores.kt:22:9: warning: unreachable code
+        null
+        ^
+examples/kotlin/09_subprogramas.kt:9:9: warning: unreachable code
+        null
+        ^
+examples/kotlin/09_subprogramas.kt:13:9: warning: unreachable code
+        null
+        ^
+examples/kotlin/09_subprogramas.kt:29:9: warning: unreachable code
+        null
+        ^
+examples/kotlin/09_subprogramas.kt:38:9: warning: unreachable code
+        null
+        ^
+examples/kotlin/10_recursividade.kt:21:9: warning: unreachable code
+        null
+        ^
+examples/kotlin/10_recursividade.kt:38:9: warning: unreachable code
+        null
+        ^
+examples/kotlin/12_programacao_assincrona.kt:13:9: warning: unreachable code
+        null
+        ^
+examples/kotlin/13_tratamento_excecoes.kt:36:9: warning: unreachable code
+        null
+        ^
+examples/kotlin/15_sistema_integrador.kt:34:9: warning: unreachable code
+        null
+        ^
+examples/kotlin/15_sistema_integrador.kt:54:9: warning: unreachable code
+        null
+        ^
+examples/kotlin/15_sistema_integrador.kt:60:9: warning: unreachable code
+        null
+        ^
+examples/kotlin/15_sistema_integrador.kt:64:9: warning: unreachable code
+        null
+        ^

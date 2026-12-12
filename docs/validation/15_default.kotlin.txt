@@ -1,0 +1,11 @@
+=== SISTEMA INTEGRADOR ===
+NOTIFICAÇÃO: Venda realizada: Teclado
+Pedido PROD-001: R$ 285.00
+NOTIFICAÇÃO: Venda realizada: Monitor
+Pedido PROD-002: R$ 810.00
+NOTIFICAÇÃO: Venda realizada: Mouse
+Pedido PROD-003: R$ 228.00
+
+=== RELATÓRIO FINAL ===
+Faturamento: R$ 1323.00
+Pedidos processados: 3

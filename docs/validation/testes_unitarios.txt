@@ -1,0 +1,18 @@
+test_errors (tests.test_frontend.LexerTests.test_errors) ... ok
+test_indentation (tests.test_frontend.LexerTests.test_indentation) ... ok
+test_literals (tests.test_frontend.LexerTests.test_literals) ... ok
+test_multiline (tests.test_frontend.LexerTests.test_multiline) ... ok
+test_tokens (tests.test_frontend.LexerTests.test_tokens) ... ok
+test_bool (tests.test_frontend.ParserTests.test_bool) ... ok
+test_missing_colon (tests.test_frontend.ParserTests.test_missing_colon) ... ok
+test_missing_operand (tests.test_frontend.ParserTests.test_missing_operand) ... ok
+test_originals (tests.test_frontend.ParserTests.test_originals) ... ok
+test_power (tests.test_frontend.ParserTests.test_power) ... ok
+test_precedence (tests.test_frontend.ParserTests.test_precedence) ... ok
+test_codegen (tests.test_frontend.SemanticTests.test_codegen) ... ok
+test_invalid_context (tests.test_frontend.SemanticTests.test_invalid_context) ... ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 0.044s
+
+OK

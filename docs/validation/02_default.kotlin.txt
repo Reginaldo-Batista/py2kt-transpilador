@@ -1,0 +1,16 @@
+=== SISTEMA ACADÊMICO ===
+
+Estudante: Ana
+Pode cursar: Estrutura de Dados
+Pode cursar: Banco de Dados
+
+Estudante: Bruno
+Pode cursar: Estrutura de Dados
+Pode cursar: Banco de Dados
+
+Estudante: Carlos
+Pode cursar: Estrutura de Dados
+Pode cursar: Projeto de Software
+
+=== CONSULTA ESPECÍFICA ===
+Ana pode cursar Banco de Dados? True

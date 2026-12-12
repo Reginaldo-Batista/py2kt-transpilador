@@ -1,0 +1,5 @@
+=== SISTEMA BANCÁRIO ===
+Saque realizado com sucesso!
+Saque não autorizado.
+Ana: R$ -200.00
+Bruno: R$ 1000.00

@@ -1,0 +1,15 @@
+=== LANCHONETE PYTHON ===
+
+1 - Ver cardápio
+2 - Adicionar produto
+3 - Consultar carrinho
+4 - Finalizar pedido
+Escolha uma opção: Código do produto: Produto adicionado!
+
+1 - Ver cardápio
+2 - Adicionar produto
+3 - Consultar carrinho
+4 - Finalizar pedido
+Escolha uma opção: 
+Total final: R$ 7.00
+Pedido finalizado!

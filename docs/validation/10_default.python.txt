@@ -1,0 +1,9 @@
+=== GERENCIADOR DE ARQUIVOS ===
+Tamanho total: 1295 KB
+
+Arquivos Python encontrados:
+/Documentos/Faculdade/trabalho.py
+/Documentos/Projetos/sistema.py
+
+Arquivos PDF encontrados:
+/Documentos/Faculdade/relatorio.pdf

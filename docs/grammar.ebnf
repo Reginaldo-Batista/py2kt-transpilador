@@ -1,0 +1,86 @@
+(* Py2Kt: subconjunto Python 3.10+, gramática do Parser manual. *)
+(* Literais entre aspas são lexemas; MAIÚSCULAS são tokens do Lexer. *)
+program          = { statement }, EOF ;
+statement        = simple, NEWLINE | compound | decorated ;
+simple           = assignment | annotation | expression_list
+                 | "return", [ expression_list ] | "raise", [ expression_list ]
+                 | "import", IDENTIFIER
+                 | "from", IDENTIFIER, "import", name_list
+                 | ("global" | "nonlocal"), name_list
+                 | "break" | "continue" | "pass" ;
+compound         = if_stmt | while_stmt | for_stmt | match_stmt
+                 | function | class_def | try_stmt | with_stmt ;
+block            = ":", NEWLINE, INDENT, statement, { statement }, DEDENT ;
+assignment       = target_list, assign_op, expression_list ;
+assign_op        = "=" | "+=" | "-=" | "*=" | "/=" ;
+annotation       = target, ":", expression, [ "=", expression ] ;
+target_list      = target, { ",", target } ;
+target           = IDENTIFIER | attribute | subscription | tuple_target ;
+tuple_target     = "(", target_list, ")" ;
+name_list        = IDENTIFIER, { ",", IDENTIFIER } ;
+if_stmt          = "if", expression, block,
+                   { "elif", expression, block }, [ "else", block ] ;
+while_stmt       = "while", expression, block ;
+for_stmt         = "for", target_list, "in", expression, block ;
+match_stmt       = "match", expression, ":", NEWLINE, INDENT,
+                   case_clause, { case_clause }, DEDENT ;
+case_clause      = "case", (literal | STRING | RAW_STRING | "_"), block ;
+function         = [ "async" ], "def", IDENTIFIER, "(", [ parameters ], ")",
+                   [ "->", expression ], block ;
+parameters       = parameter, { ",", parameter }, [ "," ] ;
+parameter        = [ "*" | "**" ], IDENTIFIER,
+                   [ ":", expression ], [ "=", expression ] ;
+class_def        = "class", IDENTIFIER, [ "(", [ expr_items ], ")" ], block ;
+decorated        = decorator, { decorator }, (function | class_def) ;
+decorator        = "@", expression, NEWLINE ;
+try_stmt         = "try", block,
+                   (except_clause, { except_clause }, [ "else", block ],
+                    [ "finally", block ] | "finally", block) ;
+except_clause    = "except", [ expression, [ "as", IDENTIFIER ] ], block ;
+with_stmt        = "with", expression, block ;
+
+(* Precedência: menor para maior. Repetições associativas à esquerda. *)
+expression       = lambda | or_expr, [ "if", or_expr, "else", expression ] ;
+lambda           = "lambda", [ lambda_params ], ":", expression ;
+lambda_params    = lambda_param, { ",", lambda_param }, [ "," ] ;
+lambda_param     = [ "*" | "**" ], IDENTIFIER, [ "=", expression ] ;
+or_expr          = and_expr, { "or", and_expr } ;
+and_expr         = not_expr, { "and", not_expr } ;
+not_expr         = "not", not_expr | comparison ;
+comparison       = bit_or, { compare_op, bit_or } ;
+compare_op       = "==" | "!=" | "<" | ">" | "<=" | ">="
+                 | "in" | "not", "in" | "is", [ "not" ] ;
+bit_or           = bit_xor, { "|", bit_xor } ;
+bit_xor          = bit_and, { "^", bit_and } ;
+bit_and          = shift, { "&", shift } ;
+shift            = addition, { ("<<" | ">>"), addition } ;
+addition         = multiplication, { ("+" | "-"), multiplication } ;
+multiplication   = unary, { ("*" | "/" | "//" | "%"), unary } ;
+unary            = ("+" | "-" | "~"), unary | power ;
+power            = postfix, [ "**", unary ] ;
+postfix          = "await", postfix | primary, { suffix } ;
+suffix           = ".", IDENTIFIER | "[", expression, "]"
+                 | "(", [ arguments ], ")" ;
+attribute        = primary, { suffix }, ".", IDENTIFIER ;
+subscription     = primary, { suffix }, "[", expression, "]" ;
+arguments        = argument, { ",", argument }, [ "," ] ;
+argument         = IDENTIFIER, "=", expression | expression, [ comprehension ] ;
+expression_list  = expression, [ ",", [ expr_items ] ] ;
+expr_items       = expression, { ",", expression }, [ "," ] ;
+primary          = IDENTIFIER | literal | strings
+                 | "(", [ expression_list ], ")" | list | dict_or_set ;
+literal          = INTEGER | FLOAT | BINARY_INTEGER | IMAGINARY
+                 | "True" | "False" | "None" ;
+strings          = string, { string } ;
+string           = STRING | RAW_STRING | FSTRING ;
+list             = "[", [ expression, (comprehension | { ",", expression }, [ "," ]) ], "]" ;
+dict_or_set      = "{", [ expression,
+                    (":", expression, (comprehension | { ",", expression, ":", expression }, [ "," ])
+                    | comprehension | { ",", expression }, [ "," ]) ], "}" ;
+comprehension    = "for", target_list, "in", or_expr, [ "if", or_expr ] ;
+
+(* Restrições: alvos e contextos são verificados na análise semântica.
+   FSTRING: texto literal, {{, }}, {expression} ou {expression:.Nf}.
+   Apenas um for e um if por compreensão; gerador em chamada é materializado.
+   Decoradores e imports são suportados somente no conjunto documentado.
+   Padrões match limitados a literais simples e _. *)

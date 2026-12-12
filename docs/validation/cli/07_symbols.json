@@ -1,0 +1,23 @@
+{
+  "locals": [
+    "cliente_vip",
+    "compra_alta",
+    "cupom_aplicavel",
+    "cupom_valido",
+    "desconto",
+    "percentual",
+    "permissao_consulta",
+    "permissoes",
+    "preco_unitario",
+    "quantidade",
+    "recebe_desconto",
+    "resultado_com_parenteses",
+    "resultado_sem_parenteses",
+    "subtotal",
+    "tem_permissao",
+    "total",
+    "verificar_cupom"
+  ],
+  "globals": [],
+  "nonlocals": []
+}

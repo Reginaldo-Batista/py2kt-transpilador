@@ -1,0 +1,1084 @@
+{
+  "kind": "program",
+  "line": 1,
+  "column": 1,
+  "data": {
+    "body": [
+      {
+        "kind": "assign",
+        "line": 1,
+        "column": 1,
+        "data": {
+          "target": {
+            "kind": "name",
+            "line": 1,
+            "column": 1,
+            "data": {
+              "name": "preco_unitario"
+            }
+          },
+          "op": "=",
+          "value": {
+            "kind": "literal",
+            "line": 1,
+            "column": 18,
+            "data": {
+              "type": "INTEGER",
+              "value": "120"
+            }
+          }
+        }
+      },
+      {
+        "kind": "assign",
+        "line": 2,
+        "column": 1,
+        "data": {
+          "target": {
+            "kind": "name",
+            "line": 2,
+            "column": 1,
+            "data": {
+              "name": "quantidade"
+            }
+          },
+          "op": "=",
+          "value": {
+            "kind": "literal",
+            "line": 2,
+            "column": 14,
+            "data": {
+              "type": "INTEGER",
+              "value": "3"
+            }
+          }
+        }
+      },
+      {
+        "kind": "assign",
+        "line": 3,
+        "column": 1,
+        "data": {
+          "target": {
+            "kind": "name",
+            "line": 3,
+            "column": 1,
+            "data": {
+              "name": "cliente_vip"
+            }
+          },
+          "op": "=",
+          "value": {
+            "kind": "literal",
+            "line": 3,
+            "column": 15,
+            "data": {
+              "type": "True",
+              "value": "True"
+            }
+          }
+        }
+      },
+      {
+        "kind": "assign",
+        "line": 4,
+        "column": 1,
+        "data": {
+          "target": {
+            "kind": "name",
+            "line": 4,
+            "column": 1,
+            "data": {
+              "name": "cupom_valido"
+            }
+          },
+          "op": "=",
+          "value": {
+            "kind": "literal",
+            "line": 4,
+            "column": 16,
+            "data": {
+              "type": "False",
+              "value": "False"
+            }
+          }
+        }
+      },
+      {
+        "kind": "assign",
+        "line": 7,
+        "column": 1,
+        "data": {
+          "target": {
+            "kind": "name",
+            "line": 7,
+            "column": 1,
+            "data": {
+              "name": "subtotal"
+            }
+          },
+          "op": "=",
+          "value": {
+            "kind": "binary",
+            "line": 7,
+            "column": 27,
+            "data": {
+              "op": "*",
+              "left": {
+                "kind": "name",
+                "line": 7,
+                "column": 12,
+                "data": {
+                  "name": "preco_unitario"
+                }
+              },
+              "right": {
+                "kind": "name",
+                "line": 7,
+                "column": 29,
+                "data": {
+                  "name": "quantidade"
+                }
+              }
+            }
+          }
+        }
+      },
+      {
+        "kind": "assign",
+        "line": 10,
+        "column": 1,
+        "data": {
+          "target": {
+            "kind": "name",
+            "line": 10,
+            "column": 1,
+            "data": {
+              "name": "compra_alta"
+            }
+          },
+          "op": "=",
+          "value": {
+            "kind": "compare",
+            "line": 10,
+            "column": 24,
+            "data": {
+              "left": {
+                "kind": "name",
+                "line": 10,
+                "column": 15,
+                "data": {
+                  "name": "subtotal"
+                }
+              },
+              "parts": [
+                [
+                  ">=",
+                  {
+                    "kind": "literal",
+                    "line": 10,
+                    "column": 27,
+                    "data": {
+                      "type": "INTEGER",
+                      "value": "300"
+                    }
+                  }
+                ]
+              ]
+            }
+          }
+        }
+      },
+      {
+        "kind": "assign",
+        "line": 13,
+        "column": 1,
+        "data": {
+          "target": {
+            "kind": "name",
+            "line": 13,
+            "column": 1,
+            "data": {
+              "name": "recebe_desconto"
+            }
+          },
+          "op": "=",
+          "value": {
+            "kind": "binary",
+            "line": 13,
+            "column": 31,
+            "data": {
+              "op": "and",
+              "left": {
+                "kind": "name",
+                "line": 13,
+                "column": 19,
+                "data": {
+                  "name": "cliente_vip"
+                }
+              },
+              "right": {
+                "kind": "name",
+                "line": 13,
+                "column": 35,
+                "data": {
+                  "name": "compra_alta"
+                }
+              }
+            }
+          }
+        }
+      },
+      {
+        "kind": "assign",
+        "line": 16,
+        "column": 1,
+        "data": {
+          "target": {
+            "kind": "name",
+            "line": 16,
+            "column": 1,
+            "data": {
+              "name": "percentual"
+            }
+          },
+          "op": "=",
+          "value": {
+            "kind": "conditional",
+            "line": 16,
+            "column": 14,
+            "data": {
+              "yes": {
+                "kind": "literal",
+                "line": 16,
+                "column": 14,
+                "data": {
+                  "type": "FLOAT",
+                  "value": "0.15"
+                }
+              },
+              "cond": {
+                "kind": "name",
+                "line": 16,
+                "column": 22,
+                "data": {
+                  "name": "recebe_desconto"
+                }
+              },
+              "no": {
+                "kind": "literal",
+                "line": 16,
+                "column": 43,
+                "data": {
+                  "type": "FLOAT",
+                  "value": "0.05"
+                }
+              }
+            }
+          }
+        }
+      },
+      {
+        "kind": "assign",
+        "line": 19,
+        "column": 1,
+        "data": {
+          "target": {
+            "kind": "name",
+            "line": 19,
+            "column": 1,
+            "data": {
+              "name": "desconto"
+            }
+          },
+          "op": "=",
+          "value": {
+            "kind": "binary",
+            "line": 19,
+            "column": 21,
+            "data": {
+              "op": "*",
+              "left": {
+                "kind": "name",
+                "line": 19,
+                "column": 12,
+                "data": {
+                  "name": "subtotal"
+                }
+              },
+              "right": {
+                "kind": "name",
+                "line": 19,
+                "column": 23,
+                "data": {
+                  "name": "percentual"
+                }
+              }
+            }
+          }
+        }
+      },
+      {
+        "kind": "assign",
+        "line": 20,
+        "column": 1,
+        "data": {
+          "target": {
+            "kind": "name",
+            "line": 20,
+            "column": 1,
+            "data": {
+              "name": "total"
+            }
+          },
+          "op": "=",
+          "value": {
+            "kind": "name",
+            "line": 20,
+            "column": 9,
+            "data": {
+              "name": "subtotal"
+            }
+          }
+        }
+      },
+      {
+        "kind": "assign",
+        "line": 21,
+        "column": 1,
+        "data": {
+          "target": {
+            "kind": "name",
+            "line": 21,
+            "column": 1,
+            "data": {
+              "name": "total"
+            }
+          },
+          "op": "-=",
+          "value": {
+            "kind": "name",
+            "line": 21,
+            "column": 10,
+            "data": {
+              "name": "desconto"
+            }
+          }
+        }
+      },
+      {
+        "kind": "assign",
+        "line": 24,
+        "column": 1,
+        "data": {
+          "target": {
+            "kind": "name",
+            "line": 24,
+            "column": 1,
+            "data": {
+              "name": "resultado_sem_parenteses"
+            }
+          },
+          "op": "=",
+          "value": {
+            "kind": "binary",
+            "line": 24,
+            "column": 31,
+            "data": {
+              "op": "+",
+              "left": {
+                "kind": "literal",
+                "line": 24,
+                "column": 28,
+                "data": {
+                  "type": "INTEGER",
+                  "value": "10"
+                }
+              },
+              "right": {
+                "kind": "binary",
+                "line": 24,
+                "column": 35,
+                "data": {
+                  "op": "*",
+                  "left": {
+                    "kind": "literal",
+                    "line": 24,
+                    "column": 33,
+                    "data": {
+                      "type": "INTEGER",
+                      "value": "5"
+                    }
+                  },
+                  "right": {
+                    "kind": "literal",
+                    "line": 24,
+                    "column": 37,
+                    "data": {
+                      "type": "INTEGER",
+                      "value": "2"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      {
+        "kind": "assign",
+        "line": 25,
+        "column": 1,
+        "data": {
+          "target": {
+            "kind": "name",
+            "line": 25,
+            "column": 1,
+            "data": {
+              "name": "resultado_com_parenteses"
+            }
+          },
+          "op": "=",
+          "value": {
+            "kind": "binary",
+            "line": 25,
+            "column": 37,
+            "data": {
+              "op": "*",
+              "left": {
+                "kind": "binary",
+                "line": 25,
+                "column": 32,
+                "data": {
+                  "op": "+",
+                  "left": {
+                    "kind": "literal",
+                    "line": 25,
+                    "column": 29,
+                    "data": {
+                      "type": "INTEGER",
+                      "value": "10"
+                    }
+                  },
+                  "right": {
+                    "kind": "literal",
+                    "line": 25,
+                    "column": 34,
+                    "data": {
+                      "type": "INTEGER",
+                      "value": "5"
+                    }
+                  }
+                }
+              },
+              "right": {
+                "kind": "literal",
+                "line": 25,
+                "column": 39,
+                "data": {
+                  "type": "INTEGER",
+                  "value": "2"
+                }
+              }
+            }
+          }
+        }
+      },
+      {
+        "kind": "def",
+        "line": 28,
+        "column": 1,
+        "data": {
+          "name": "verificar_cupom",
+          "params": [],
+          "annotation": null,
+          "body": [
+            {
+              "kind": "expr",
+              "line": 29,
+              "column": 5,
+              "data": {
+                "value": {
+                  "kind": "call",
+                  "line": 29,
+                  "column": 10,
+                  "data": {
+                    "func": {
+                      "kind": "name",
+                      "line": 29,
+                      "column": 5,
+                      "data": {
+                        "name": "print"
+                      }
+                    },
+                    "args": [
+                      {
+                        "kind": "literal",
+                        "line": 29,
+                        "column": 11,
+                        "data": {
+                          "type": "STRING",
+                          "value": "Consultando cupom..."
+                        }
+                      }
+                    ],
+                    "kwargs": []
+                  }
+                }
+              }
+            },
+            {
+              "kind": "return",
+              "line": 30,
+              "column": 5,
+              "data": {
+                "value": {
+                  "kind": "name",
+                  "line": 30,
+                  "column": 12,
+                  "data": {
+                    "name": "cupom_valido"
+                  }
+                }
+              }
+            }
+          ],
+          "decorators": [],
+          "async_": false
+        }
+      },
+      {
+        "kind": "assign",
+        "line": 33,
+        "column": 1,
+        "data": {
+          "target": {
+            "kind": "name",
+            "line": 33,
+            "column": 1,
+            "data": {
+              "name": "cupom_aplicavel"
+            }
+          },
+          "op": "=",
+          "value": {
+            "kind": "binary",
+            "line": 33,
+            "column": 25,
+            "data": {
+              "op": "and",
+              "left": {
+                "kind": "literal",
+                "line": 33,
+                "column": 19,
+                "data": {
+                  "type": "False",
+                  "value": "False"
+                }
+              },
+              "right": {
+                "kind": "call",
+                "line": 33,
+                "column": 44,
+                "data": {
+                  "func": {
+                    "kind": "name",
+                    "line": 33,
+                    "column": 29,
+                    "data": {
+                      "name": "verificar_cupom"
+                    }
+                  },
+                  "args": [],
+                  "kwargs": []
+                }
+              }
+            }
+          }
+        }
+      },
+      {
+        "kind": "assign",
+        "line": 36,
+        "column": 1,
+        "data": {
+          "target": {
+            "kind": "name",
+            "line": 36,
+            "column": 1,
+            "data": {
+              "name": "permissoes"
+            }
+          },
+          "op": "=",
+          "value": {
+            "kind": "literal",
+            "line": 36,
+            "column": 14,
+            "data": {
+              "type": "BINARY_INTEGER",
+              "value": "0b1010"
+            }
+          }
+        }
+      },
+      {
+        "kind": "assign",
+        "line": 37,
+        "column": 1,
+        "data": {
+          "target": {
+            "kind": "name",
+            "line": 37,
+            "column": 1,
+            "data": {
+              "name": "permissao_consulta"
+            }
+          },
+          "op": "=",
+          "value": {
+            "kind": "literal",
+            "line": 37,
+            "column": 22,
+            "data": {
+              "type": "BINARY_INTEGER",
+              "value": "0b0010"
+            }
+          }
+        }
+      },
+      {
+        "kind": "assign",
+        "line": 39,
+        "column": 1,
+        "data": {
+          "target": {
+            "kind": "name",
+            "line": 39,
+            "column": 1,
+            "data": {
+              "name": "tem_permissao"
+            }
+          },
+          "op": "=",
+          "value": {
+            "kind": "call",
+            "line": 39,
+            "column": 21,
+            "data": {
+              "func": {
+                "kind": "name",
+                "line": 39,
+                "column": 17,
+                "data": {
+                  "name": "bool"
+                }
+              },
+              "args": [
+                {
+                  "kind": "binary",
+                  "line": 40,
+                  "column": 16,
+                  "data": {
+                    "op": "&",
+                    "left": {
+                      "kind": "name",
+                      "line": 40,
+                      "column": 5,
+                      "data": {
+                        "name": "permissoes"
+                      }
+                    },
+                    "right": {
+                      "kind": "name",
+                      "line": 40,
+                      "column": 18,
+                      "data": {
+                        "name": "permissao_consulta"
+                      }
+                    }
+                  }
+                }
+              ],
+              "kwargs": []
+            }
+          }
+        }
+      },
+      {
+        "kind": "expr",
+        "line": 43,
+        "column": 1,
+        "data": {
+          "value": {
+            "kind": "call",
+            "line": 43,
+            "column": 6,
+            "data": {
+              "func": {
+                "kind": "name",
+                "line": 43,
+                "column": 1,
+                "data": {
+                  "name": "print"
+                }
+              },
+              "args": [
+                {
+                  "kind": "literal",
+                  "line": 43,
+                  "column": 7,
+                  "data": {
+                    "type": "STRING",
+                    "value": "=== RESUMO DA COMPRA ==="
+                  }
+                }
+              ],
+              "kwargs": []
+            }
+          }
+        }
+      },
+      {
+        "kind": "expr",
+        "line": 44,
+        "column": 1,
+        "data": {
+          "value": {
+            "kind": "call",
+            "line": 44,
+            "column": 6,
+            "data": {
+              "func": {
+                "kind": "name",
+                "line": 44,
+                "column": 1,
+                "data": {
+                  "name": "print"
+                }
+              },
+              "args": [
+                {
+                  "kind": "fstring",
+                  "line": 44,
+                  "column": 7,
+                  "data": {
+                    "parts": [
+                      "Subtotal: R$ ",
+                      [
+                        {
+                          "kind": "name",
+                          "line": 1,
+                          "column": 1,
+                          "data": {
+                            "name": "subtotal"
+                          }
+                        },
+                        ".2f"
+                      ]
+                    ]
+                  }
+                }
+              ],
+              "kwargs": []
+            }
+          }
+        }
+      },
+      {
+        "kind": "expr",
+        "line": 45,
+        "column": 1,
+        "data": {
+          "value": {
+            "kind": "call",
+            "line": 45,
+            "column": 6,
+            "data": {
+              "func": {
+                "kind": "name",
+                "line": 45,
+                "column": 1,
+                "data": {
+                  "name": "print"
+                }
+              },
+              "args": [
+                {
+                  "kind": "fstring",
+                  "line": 45,
+                  "column": 7,
+                  "data": {
+                    "parts": [
+                      "Desconto: R$ ",
+                      [
+                        {
+                          "kind": "name",
+                          "line": 1,
+                          "column": 1,
+                          "data": {
+                            "name": "desconto"
+                          }
+                        },
+                        ".2f"
+                      ]
+                    ]
+                  }
+                }
+              ],
+              "kwargs": []
+            }
+          }
+        }
+      },
+      {
+        "kind": "expr",
+        "line": 46,
+        "column": 1,
+        "data": {
+          "value": {
+            "kind": "call",
+            "line": 46,
+            "column": 6,
+            "data": {
+              "func": {
+                "kind": "name",
+                "line": 46,
+                "column": 1,
+                "data": {
+                  "name": "print"
+                }
+              },
+              "args": [
+                {
+                  "kind": "fstring",
+                  "line": 46,
+                  "column": 7,
+                  "data": {
+                    "parts": [
+                      "Total: R$ ",
+                      [
+                        {
+                          "kind": "name",
+                          "line": 1,
+                          "column": 1,
+                          "data": {
+                            "name": "total"
+                          }
+                        },
+                        ".2f"
+                      ]
+                    ]
+                  }
+                }
+              ],
+              "kwargs": []
+            }
+          }
+        }
+      },
+      {
+        "kind": "expr",
+        "line": 48,
+        "column": 1,
+        "data": {
+          "value": {
+            "kind": "call",
+            "line": 48,
+            "column": 6,
+            "data": {
+              "func": {
+                "kind": "name",
+                "line": 48,
+                "column": 1,
+                "data": {
+                  "name": "print"
+                }
+              },
+              "args": [
+                {
+                  "kind": "literal",
+                  "line": 48,
+                  "column": 7,
+                  "data": {
+                    "type": "STRING",
+                    "value": "\n=== EXPRESSÕES ==="
+                  }
+                }
+              ],
+              "kwargs": []
+            }
+          }
+        }
+      },
+      {
+        "kind": "expr",
+        "line": 49,
+        "column": 1,
+        "data": {
+          "value": {
+            "kind": "call",
+            "line": 49,
+            "column": 6,
+            "data": {
+              "func": {
+                "kind": "name",
+                "line": 49,
+                "column": 1,
+                "data": {
+                  "name": "print"
+                }
+              },
+              "args": [
+                {
+                  "kind": "literal",
+                  "line": 49,
+                  "column": 7,
+                  "data": {
+                    "type": "STRING",
+                    "value": "Sem parênteses:"
+                  }
+                },
+                {
+                  "kind": "name",
+                  "line": 49,
+                  "column": 26,
+                  "data": {
+                    "name": "resultado_sem_parenteses"
+                  }
+                }
+              ],
+              "kwargs": []
+            }
+          }
+        }
+      },
+      {
+        "kind": "expr",
+        "line": 50,
+        "column": 1,
+        "data": {
+          "value": {
+            "kind": "call",
+            "line": 50,
+            "column": 6,
+            "data": {
+              "func": {
+                "kind": "name",
+                "line": 50,
+                "column": 1,
+                "data": {
+                  "name": "print"
+                }
+              },
+              "args": [
+                {
+                  "kind": "literal",
+                  "line": 50,
+                  "column": 7,
+                  "data": {
+                    "type": "STRING",
+                    "value": "Com parênteses:"
+                  }
+                },
+                {
+                  "kind": "name",
+                  "line": 50,
+                  "column": 26,
+                  "data": {
+                    "name": "resultado_com_parenteses"
+                  }
+                }
+              ],
+              "kwargs": []
+            }
+          }
+        }
+      },
+      {
+        "kind": "expr",
+        "line": 51,
+        "column": 1,
+        "data": {
+          "value": {
+            "kind": "call",
+            "line": 51,
+            "column": 6,
+            "data": {
+              "func": {
+                "kind": "name",
+                "line": 51,
+                "column": 1,
+                "data": {
+                  "name": "print"
+                }
+              },
+              "args": [
+                {
+                  "kind": "literal",
+                  "line": 51,
+                  "column": 7,
+                  "data": {
+                    "type": "STRING",
+                    "value": "Cupom aplicável:"
+                  }
+                },
+                {
+                  "kind": "name",
+                  "line": 51,
+                  "column": 27,
+                  "data": {
+                    "name": "cupom_aplicavel"
+                  }
+                }
+              ],
+              "kwargs": []
+            }
+          }
+        }
+      },
+      {
+        "kind": "expr",
+        "line": 52,
+        "column": 1,
+        "data": {
+          "value": {
+            "kind": "call",
+            "line": 52,
+            "column": 6,
+            "data": {
+              "func": {
+                "kind": "name",
+                "line": 52,
+                "column": 1,
+                "data": {
+                  "name": "print"
+                }
+              },
+              "args": [
+                {
+                  "kind": "literal",
+                  "line": 52,
+                  "column": 7,
+                  "data": {
+                    "type": "STRING",
+                    "value": "Permissão de consulta:"
+                  }
+                },
+                {
+                  "kind": "name",
+                  "line": 52,
+                  "column": 33,
+                  "data": {
+                    "name": "tem_permissao"
+                  }
+                }
+              ],
+              "kwargs": []
+            }
+          }
+        }
+      }
+    ]
+  }
+}
